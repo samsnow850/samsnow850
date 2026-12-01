@@ -43,7 +43,7 @@ A few of the projects I've designed, developed, and shipped through **Snow Studi
 <tr>
 <td width="50%" valign="top">
 
-#### [SF POPOS](https://snowstudios.app/SF-POPOS)
+#### [SF POPOS](https://snowstudios.app/sf-popos)
 
 **Discover San Francisco's hidden public spaces.**
 
@@ -56,7 +56,7 @@ A mobile guide to privately owned public open spaces throughout San Francisco. E
 </td>
 <td width="50%" valign="top">
 
-#### [Shelf Track](https://snowstudios.app/Shelf-Track)
+#### [Shelf Track](https://snowstudios.app/shelf-track)
 
 **A simpler way to manage inventory.**
 
